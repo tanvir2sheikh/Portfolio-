@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aria Cole — Thumbnail Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADING SCREEN -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">AC</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <span class="loader-text" id="loaderText">Loading Experience...</span>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#">AC<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta magnetic">Hire Me</a>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#work" class="mobile-link">Work</a></li>
+      <li><a href="#process" class="mobile-link">Process</a></li>
+      <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <!-- Floating blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+    <!-- Noise overlay -->
+    <div class="noise"></div>
+
+    <div class="hero-inner">
+      <div class="hero-left reveal-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Projects
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-line">Hi, I'm</span>
+          <span class="hero-name">Aria Cole</span>
+          <span class="hero-role italic">Thumbnail Designer</span>
+        </h1>
+        <p class="hero-sub">I craft click-worthy YouTube thumbnails that stop scrollers and convert viewers into loyal fans — blending bold visuals with psychological design.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary magnetic">
+            <span>Get In Touch</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#work" class="btn-ghost">View Work</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-avatars">
+            <img src="https://i.pravatar.cc/48?img=1" alt="Client" class="trust-avatar" />
+            <img src="https://i.pravatar.cc/48?img=5" alt="Client" class="trust-avatar" />
+            <img src="https://i.pravatar.cc/48?img=9" alt="Client" class="trust-avatar" />
+            <img src="https://i.pravatar.cc/48?img=12" alt="Client" class="trust-avatar" />
+          </div>
+          <div class="trust-text">
+            <strong>200+</strong> happy creators
+            <div class="trust-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal-right">
+        <div class="hero-portrait-wrap">
+          <div class="portrait-ring portrait-ring-1"></div>
+          <div class="portrait-ring portrait-ring-2"></div>
+          <div class="hero-portrait">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=500&auto=format&fit=crop&q=80" alt="Aria Cole" />
+          </div>
+          <!-- Floating chips -->
+          <div class="hero-chip chip-1">
+            <span class="chip-icon">🎯</span>
+            <span>CTR Optimized</span>
+          </div>
+          <div class="hero-chip chip-2">
+            <span class="chip-icon">⚡</span>
+            <span>48h Delivery</span>
+          </div>
+          <div class="hero-chip chip-3">
+            <span class="chip-icon">🏆</span>
+            <span>Top Rated</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-brands">
+      <span class="brands-label">Trusted By Creators At</span>
+      <div class="brands-list">
+        <span>MrBeast Studio</span>
+        <span class="sep">·</span>
+        <span>Veritasium</span>
+        <span class="sep">·</span>
+        <span>MKBHD</span>
+        <span class="sep">·</span>
+        <span>Mark Rober</span>
+        <span class="sep">·</span>
+        <span>Kurzgesagt</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll" id="heroScroll">
+      <div class="scroll-wheel"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FEATURED PROJECTS
+  ============================================================ -->
+  <section class="featured" id="work">
+    <div class="section-header reveal-up">
+      <span class="section-tag">Featured Work</span>
+      <h2 class="section-title">Projects That <em>Performed</em></h2>
+      <p class="section-sub">Each thumbnail was engineered for maximum click-through. Real results, real channels.</p>
+    </div>
+
+    <div class="featured-grid">
+      <!-- Card 1 -->
+      <div class="feat-card tilt-card reveal-up" data-delay="0">
+        <div class="feat-card-inner">
+          <div class="feat-img-wrap">
+            <div class="feat-img">
+              <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=700&auto=format&fit=crop&q=80" alt="Gaming Channel Thumbnail" loading="lazy" />
+            </div>
+            <div class="feat-overlay">
+              <button class="feat-view magnetic" data-project="0">View Project</button>
+            </div>
+            <div class="feat-badge">+340% CTR</div>
+          </div>
+          <div class="feat-info">
+            <span class="feat-cat">Gaming · Action</span>
+            <h3 class="feat-title">Adrenaline Rush Series</h3>
+            <p class="feat-desc">Epic gaming thumbnails for a 2M sub channel — explosive colors, dramatic poses.</p>
+            <div class="feat-meta">
+              <span>2024</span>
+              <span>12 Thumbnails</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-glow"></div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="feat-card tilt-card reveal-up" data-delay="100">
+        <div class="feat-card-inner">
+          <div class="feat-img-wrap">
+            <div class="feat-img">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&auto=format&fit=crop&q=80" alt="Finance Channel" loading="lazy" />
+            </div>
+            <div class="feat-overlay">
+              <button class="feat-view magnetic" data-project="1">View Project</button>
+            </div>
+            <div class="feat-badge">+280% CTR</div>
+          </div>
+          <div class="feat-info">
+            <span class="feat-cat">Finance · Education</span>
+            <h3 class="feat-title">Wealth Builders</h3>
+            <p class="feat-desc">Clean, authoritative thumbnails for a finance educator — trust meets visual impact.</p>
+            <div class="feat-meta">
+              <span>2024</span>
+              <span>8 Thumbnails</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-glow"></div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="feat-card tilt-card reveal-up" data-delay="200">
+        <div class="feat-card-inner">
+          <div class="feat-img-wrap">
+            <div class="feat-img">
+              <img src="https://images.unsplash.com/photo-1617802690992-15d93263d3a9?w=700&auto=format&fit=crop&q=80" alt="Tech Channel" loading="lazy" />
+            </div>
+            <div class="feat-overlay">
+              <button class="feat-view magnetic" data-project="2">View Project</button>
+            </div>
+            <div class="feat-badge">+190% CTR</div>
+          </div>
+          <div class="feat-info">
+            <span class="feat-cat">Technology · Reviews</span>
+            <h3 class="feat-title">Byte & Beyond</h3>
+            <p class="feat-desc">Sleek tech review thumbnails — minimal yet magnetic, engineered for device-lovers.</p>
+            <div class="feat-meta">
+              <span>2023</span>
+              <span>20 Thumbnails</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SELECTED WORKS GRID
+  ============================================================ -->
+  <section class="works" id="works">
+    <div class="section-header reveal-up">
+      <span class="section-tag">Selected Works</span>
+      <h2 class="section-title">The Full <em>Gallery</em></h2>
+    </div>
+
+    <div class="works-filter reveal-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="gaming">Gaming</button>
+      <button class="filter-btn" data-filter="finance">Finance</button>
+      <button class="filter-btn" data-filter="tech">Tech</button>
+      <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+    </div>
+
+    <div class="works-grid">
+      <div class="work-item reveal-up" data-category="gaming" data-img="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800&auto=format&fit=crop&q=80">
+        <div class="work-img"><img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=500&auto=format&fit=crop&q=80" loading="lazy" alt="Gaming"/></div>
+        <div class="work-info"><h4>Neon Warrior</h4><span>Gaming</span></div>
+        <div class="work-hover"><span>View</span></div>
+      </div>
+      <div class="work-item reveal-up" data-category="finance" data-img="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&auto=format&fit=crop&q=80">
+        <div class="work-img"><img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=500&auto=format&fit=crop&q=80" loading="lazy" alt="Finance"/></div>
+        <div class="work-info"><h4>Million Dollar Mind</h4><span>Finance</span></div>
+        <div class="work-hover"><span>View</span></div>
+      </div>
+      <div class="work-item reveal-up large" data-category="tech" data-img="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop&q=80">
+        <div class="work-img"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500&auto=format&fit=crop&q=80" loading="lazy" alt="Tech"/></div>
+        <div class="work-info"><h4>Circuit Dreams</h4><span>Tech</span></div>
+        <div class="work-hover"><span>View</span></div>
+      </div>
+      <div class="work-item reveal-up" data-category="lifestyle" data-img="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&auto=format&fit=crop&q=80">
+        <div class="work-img"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&auto=format&fit=crop&q=80" loading="lazy" alt="Lifestyle"/></div>
+        <div class="work-info"><h4>Taste The World</h4><span>Lifestyle</span></div>
+        <div class="work-hover"><span>View</span></div>
+      </div>
+      <div class="work-item reveal-up" data-category="gaming" data-img="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&auto=format&fit=crop&q=80">
+        <div class="work-img"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=500&auto=format&fit=crop&q=80" loading="lazy" alt="Gaming"/></div>
+        <div class="work-info"><h4>Apex Legends Series</h4><span>Gaming</span></div>
+        <div class="work-hover"><span>View</span></div>
+      </div>
+      <div class="work-item reveal-up" data-category="finance" data-img="https://images.unsplash.com/photo-1559526324-593bc073d938?w=800&auto=format&fit=crop&q=80">
+        <div class="work-img"><img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=500&auto=format&fit=crop&q=80" loading="lazy" alt="Finance"/></div>
+        <div class="work-info"><h4>Stock Market Secrets</h4><span>Finance</span></div>
+        <div class="work-hover"><span>View</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROCESS SECTION
+  ============================================================ -->
+  <section class="process" id="process">
+    <div class="blob blob-p1"></div>
+    <div class="blob blob-p2"></div>
+    <div class="noise"></div>
+
+    <div class="section-header reveal-up">
+      <span class="section-tag">How It Works</span>
+      <h2 class="section-title">From Brief to <em>Brilliant</em></h2>
+      <p class="section-sub">A refined 3-step process designed to deliver stunning results, every time.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-card reveal-up float-card" data-delay="0">
+        <div class="process-num">01</div>
+        <div class="process-icon">🔍</div>
+        <h3>Discover</h3>
+        <p>Deep-dive into your niche, audience psychology, and top performers. We identify exactly what triggers a click.</p>
+        <ul class="process-list">
+          <li>Channel Audit</li>
+          <li>Competitor Research</li>
+          <li>Audience Profiling</li>
+        </ul>
+      </div>
+
+      <div class="process-connector">
+        <svg viewBox="0 0 200 80" fill="none" class="connector-svg">
+          <path d="M0 40 Q50 0 100 40 Q150 80 200 40" stroke="url(#grad1)" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+          <defs>
+            <linearGradient id="grad1" x1="0" y1="0" x2="200" y2="0">
+              <stop offset="0%" stop-color="#A7B87A"/>
+              <stop offset="100%" stop-color="#5B6B3E"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="process-card reveal-up float-card" data-delay="150">
+        <div class="process-num">02</div>
+        <div class="process-icon">🎨</div>
+        <h3>Design</h3>
+        <p>Craft high-impact visuals using bold typography, color psychology, and click-trigger composition techniques.</p>
+        <ul class="process-list">
+          <li>3 Unique Concepts</li>
+          <li>Color Psychology</li>
+          <li>Rapid Iterations</li>
+        </ul>
+      </div>
+
+      <div class="process-connector">
+        <svg viewBox="0 0 200 80" fill="none" class="connector-svg">
+          <path d="M0 40 Q50 80 100 40 Q150 0 200 40" stroke="url(#grad2)" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+          <defs>
+            <linearGradient id="grad2" x1="0" y1="0" x2="200" y2="0">
+              <stop offset="0%" stop-color="#A7B87A"/>
+              <stop offset="100%" stop-color="#5B6B3E"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="process-card reveal-up float-card" data-delay="300">
+        <div class="process-num">03</div>
+        <div class="process-icon">🚀</div>
+        <h3>Deliver</h3>
+        <p>Final files delivered in all YouTube-optimized formats with a 48-hour turnaround and unlimited revisions.</p>
+        <ul class="process-list">
+          <li>48h Turnaround</li>
+          <li>All File Formats</li>
+          <li>Unlimited Revisions</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATS SECTION
+  ============================================================ -->
+  <section class="stats">
+    <div class="stats-grid">
+      <div class="stat-item reveal-up">
+        <span class="stat-num" data-target="200">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Thumbnails Delivered</span>
+      </div>
+      <div class="stat-item reveal-up" data-delay="100">
+        <span class="stat-num" data-target="340">0</span><span class="stat-plus">%</span>
+        <span class="stat-label">Avg CTR Increase</span>
+      </div>
+      <div class="stat-item reveal-up" data-delay="200">
+        <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+        <span class="stat-label">Client Satisfaction</span>
+      </div>
+      <div class="stat-item reveal-up" data-delay="300">
+        <span class="stat-num" data-target="48">0</span><span class="stat-plus">h</span>
+        <span class="stat-label">Avg Turnaround</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section class="testimonials" id="testimonials">
+    <div class="blob blob-t1"></div>
+    <div class="noise"></div>
+    <div class="section-header reveal-up">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-title">Creators <em>Love It</em></h2>
+    </div>
+
+    <div class="testimonial-track-wrap">
+      <div class="testimonial-track" id="testimonialTrack">
+        <!-- Testimonial cards duplicated for infinite loop -->
+        <div class="testi-card glass-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Aria's thumbnails literally 3x'd my CTR in 2 weeks. I went from 3% to 9.4% — insane. The level of psychological understanding behind each design is next level."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=3" alt="Jake M" />
+            <div><strong>Jake Morrison</strong><span>GamingWithJake · 1.2M Subs</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Best investment I've made for my channel. Every single thumbnail she creates stops the scroll. My watch time shot up 60% because more people actually click now."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=7" alt="Sarah K" />
+            <div><strong>Sarah Klein</strong><span>Finance Forward · 890K Subs</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"I've worked with 6 thumbnail designers. Aria is in a different league. She understands the YouTube algorithm AND design at a level that's rare. Absolutely recommend."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=11" alt="Marcus L" />
+            <div><strong>Marcus Lee</strong><span>TechUnboxed · 2.1M Subs</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Delivery was 24 hours early, revisions were instant, and the final product exceeded everything I imagined. This is what premium service actually looks like."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=15" alt="Elena R" />
+            <div><strong>Elena Rodriguez</strong><span>EatWithElena · 540K Subs</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"My biggest video ever went viral partly because of the thumbnail. 8.2% CTR on a video about budgeting — nobody does budgeting thumbnails this well. Period."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=20" alt="David W" />
+            <div><strong>David Wong</strong><span>WealthPath · 320K Subs</span></div>
+          </div>
+        </div>
+        <!-- Duplicates for infinite scroll -->
+        <div class="testi-card glass-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Aria's thumbnails literally 3x'd my CTR in 2 weeks. I went from 3% to 9.4% — insane. The level of psychological understanding behind each design is next level."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=3" alt="Jake M" />
+            <div><strong>Jake Morrison</strong><span>GamingWithJake · 1.2M Subs</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Best investment I've made for my channel. Every single thumbnail she creates stops the scroll. My watch time shot up 60% because more people actually click now."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=7" alt="Sarah K" />
+            <div><strong>Sarah Klein</strong><span>Finance Forward · 890K Subs</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BIG CTA SECTION
+  ============================================================ -->
+  <section class="cta-section" id="contact">
+    <div class="blob blob-c1"></div>
+    <div class="blob blob-c2"></div>
+    <div class="blob blob-c3"></div>
+    <div class="noise"></div>
+    <div class="cta-inner reveal-up">
+      <span class="section-tag">Ready to Grow?</span>
+      <h2 class="cta-title">Let's Make It<br><em>Happen</em></h2>
+      <p class="cta-sub">Stop leaving clicks on the table. Let's build thumbnails that make your audience <em>have</em> to watch.</p>
+      <div class="cta-actions">
+        <a href="mailto:aria@example.com" class="btn-primary large magnetic ripple">
+          <span>Start a Project</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://calendly.com" target="_blank" class="btn-ghost large">Book a Call</a>
+      </div>
+      <div class="cta-contact-info">
+        <a href="mailto:aria@thumbnailcraft.co">aria@thumbnailcraft.co</a>
+        <span>·</span>
+        <a href="https://twitter.com">@ariacole</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">AC<span>.</span></div>
+      <nav class="footer-nav">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 01-1.93.07 4.28 4.28 0 004 2.98 8.521 8.521 0 01-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Behance">
+          <svg viewBox="0 0 24 24"><path d="M8.228 15.01h-2.228v-2.01h2.261c1.878 0 2.003 2.01-.033 2.01zm6.758-2.677h3.018c-.117-1.715-2.73-1.895-3.018 0zm-6.804-1.333h-2.182v-1.976h2.215c1.538 0 1.760 1.976-.033 1.976zm9.792-5h-5.974v1h5.974v-1zm-2.935 8.718c-2.629 0-3.02-1.534-3.02-2.668h5.033c.085-.468.085-3.287-2.858-3.287-2.927 0-3.217 2.507-3.217 2.954 0 3.26 2.437 3.261 4.058 3.261 1.429 0 2.53-.577 2.786-1.843l-1.157-.011c-.167.496-.735.594-1.625.594zm-13.039 2.282v-12h6.635c4.832 0 4.695 6.575.785 7.218 4.119.437 4.204 7.332-.785 7.332h-6.635v-2.55z"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">© 2025 Aria Cole. All rights reserved. Made with ♥ for creators.</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       MODALS
+  ============================================================ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen image viewer -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <img id="lightboxImg" src="" alt="Work Preview" />
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
